@@ -9,6 +9,12 @@ cask "dot" do
   desc "Speech-to-text dictation at the cursor in any app"
   homepage "https://dot.anandlo.com/"
 
+  livecheck do
+    url :url
+    strategy :git
+    regex(/^v?(\d+(?:\.\d+)+(?:-beta)?)$/i)
+  end
+
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
