@@ -1,8 +1,8 @@
 # Dot is self-signed and not notarized. On first launch, open it from
 # System Settings > Privacy & Security > Open Anyway. See https://github.com/anandlo/dot#install
 cask "dot" do
-  version "0.1.0-beta"
-  sha256 "e85af0228a20fe9b677967ab4a9f8dba152d44ec6dbd885e1e75fce4a1654c8c"
+  version "0.2.0-beta"
+  sha256 "a4f4932e8c51fd1550413a1f78c09e68ceae66ba62192b11bb81498c2a72691d"
 
   url "https://github.com/anandlo/dot/releases/download/v#{version}/Dot-#{version}-arm64.dmg"
   name "Dot"
