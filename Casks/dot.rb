@@ -1,18 +1,5 @@
-# The cask for anandlo/homebrew-tap. This copy is the template the project
-# repository tracks, so the stanza is version-controlled and reviewable next to
-# the code it ships. The published copy is the one `scripts/release.sh` renders
-# into build/release/homebrew/Casks/dot.rb and attaches to the release: it is
-# identical to this file except for the two volatile lines below, which the
-# script rewrites from VERSION and from the checksum of the DMG that build
-# produced. A checksum belongs to one set of bytes, so a script cannot render it
-# here without lying about artifacts built elsewhere — hence the placeholder.
-#
-# There is deliberately no `quarantine` stanza and no `postflight`: Homebrew
-# calls `quarantine()` on every cask download and offers no way to skip it, so a
-# stanza here would either do nothing or be rejected in review. Dot is self-signed
-# and not notarized, so the first launch goes through
-# System Settings → Privacy & Security → Open Anyway. That is documented in
-# README.md, which is the only supported route.
+# Dot is self-signed and not notarized. On first launch, open it from
+# System Settings > Privacy & Security > Open Anyway. See https://github.com/anandlo/dot#install
 cask "dot" do
   version "0.3.0-beta"
   sha256 "ed21209b0414c6fda2c2d31c351ef8a9906088c80e2d62cb3ac65798fd77e9d0"
